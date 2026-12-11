@@ -1,5 +1,8 @@
-h1 { color: #42e3f5; }
+h1 { color: white; }
 p { color: #a1f542; }
 h2 {
   background: #7b74c2;
+}
+.gura{
+  background: linear-gradient(to right , #38a092 , #fdbf3b);
 }
