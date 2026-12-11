@@ -3,7 +3,7 @@ p { color: #a1f542; }
 h2 {
   background: linear-gradient(to right , #800080 , #4B0082);
   color: white;
-  border: solid 3px #6495ED;
+  border: solid 5px #6495ED;
 }
 .gura{
   background: linear-gradient(to right , #38a092 , #fdbf3b);
