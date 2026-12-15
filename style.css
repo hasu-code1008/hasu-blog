@@ -4,6 +4,7 @@ p { color: ##E65730;
 h2 {
   color: black;
   border: solid 5px #6495ED;
+  text-align: center;
 }
 .gura{
   background: linear-gradient(to right , #38a092 , #fdbf3b);
