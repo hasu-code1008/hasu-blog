@@ -2,7 +2,6 @@ h1 { color: white; }
 p { color: ##E65730;
     }
 h2 {
-  background: linear-gradient(to right , #800080 , #4B0082);
   color: white;
   border: solid 5px #6495ED;
 }
