@@ -15,3 +15,8 @@ h2 {
 body{
     background:# F5F5F5;
 }
+.icon{
+    position: fixed;
+    right: 40px;
+    bottom: 120px;
+}
